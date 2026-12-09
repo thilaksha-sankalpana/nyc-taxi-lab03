@@ -63,5 +63,5 @@ def load_month(month, env_file, cache=CACHE, force=False,
 
 
 def run_range(start, end, env_file, **options):
-    # TODO 3: iterate inclusive months; stop on first failure.
-    raise NotImplementedError('Implement TODO 3 in the lab manual')
+    for month in months_between(start, end):
+        load_month(month, env_file, **options)
